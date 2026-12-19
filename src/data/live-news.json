@@ -8,7 +8,12 @@
     "us",
     "world"
   ],
-  "warnings": [],
+  "warnings": [
+    "fetch failed",
+    "fetch failed",
+    "fetch failed",
+    "fetch failed"
+  ],
   "clustering": {
     "method": "headline-token-similarity",
     "minimumDistinctPublishers": 2,
@@ -2816,12 +2821,9 @@
     "version": "1.0",
     "stage": "source-quality",
     "registryVersion": 1,
-    "assessed": 116,
+    "assessed": 113,
     "accepted": 113,
-    "rejected": 3,
-    "rejectionSummary": {
-      "title-too-short": 3,
-      "promotional-title-pattern": 3
-    }
+    "rejected": 0,
+    "rejectionSummary": {}
   }
 }

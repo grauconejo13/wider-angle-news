@@ -7,6 +7,8 @@
     "texas"
   ],
   "warnings": [
+    "San Antonio: GDELT returned HTTP 429",
+    "Texas: GDELT returned HTTP 429",
     "United States: GDELT returned HTTP 429",
     "Wider World: GDELT returned HTTP 429"
   ],
@@ -1266,11 +1268,9 @@
     "version": "1.0",
     "stage": "source-quality",
     "registryVersion": 1,
-    "assessed": 44,
+    "assessed": 43,
     "accepted": 43,
-    "rejected": 1,
-    "rejectionSummary": {
-      "title-too-short": 1
-    }
+    "rejected": 0,
+    "rejectionSummary": {}
   }
 }

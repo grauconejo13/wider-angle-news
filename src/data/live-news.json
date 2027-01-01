@@ -9,8 +9,8 @@
     "world"
   ],
   "warnings": [
-    "San Antonio: GDELT returned HTTP 429",
-    "Texas: GDELT returned HTTP 429",
+    "fetch failed",
+    "fetch failed",
     "fetch failed",
     "fetch failed"
   ],
